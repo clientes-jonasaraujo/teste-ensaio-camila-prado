@@ -1,0 +1,241 @@
+{
+  "versaoEstado": 1,
+  "id": "site-my4wlbgc",
+  "modelo": 5,
+  "ficha": {
+    "nomeCompleto": "TESTE Ensaio — Camila Prado",
+    "nomeProfissional": "Camila Prado",
+    "crp": "02/77777",
+    "genero": "a",
+    "profissao": "",
+    "whatsapp": "5581999887766",
+    "email": "",
+    "modalidade": "ambos",
+    "cidade": "Recife, Graças",
+    "endereco": "Recife, Graças",
+    "dominio": "",
+    "pacote": "pagina-ads"
+  },
+  "abertura": {
+    "rotulo": "",
+    "titulo": "",
+    "abordagem": "Psicoterapia com orientação psicanalítica",
+    "publicos": [
+      "adultos",
+      "jovens"
+    ],
+    "publicosLivres": [
+      "pais de adolescentes"
+    ],
+    "valor": "230",
+    "duracao": 50,
+    "pacotes": "Pacote de 4 sessões por R$ 840, com pagamento no início do mês.",
+    "botaoHero": "Fale comigo"
+  },
+  "paraQuem": {
+    "tituloSecao": "Para quem é",
+    "intro": "Atendo jovens e adultos em sessões presenciais no bairro das Graças, no Recife, e também on-line. O trabalho começa com uma primeira conversa, sem compromisso. (Texto fictício do ensaio geral.)",
+    "cartoes": [
+      {
+        "frase": "",
+        "titulo": "",
+        "texto": ""
+      },
+      {
+        "frase": "",
+        "titulo": "",
+        "texto": ""
+      },
+      {
+        "frase": "",
+        "titulo": "",
+        "texto": ""
+      }
+    ],
+    "disposicao": "grade"
+  },
+  "citacao": {
+    "frase": "",
+    "autoria": ""
+  },
+  "comoFunciona": {
+    "tituloSecao": "Como funciona",
+    "passos": [
+      {
+        "titulo": "",
+        "texto": ""
+      },
+      {
+        "titulo": "",
+        "texto": ""
+      },
+      {
+        "titulo": "",
+        "texto": ""
+      }
+    ],
+    "botaoMeio": "Tirar uma dúvida pelo WhatsApp"
+  },
+  "espaco": {
+    "titulo": "O espaço",
+    "texto": "",
+    "enderecoLinha": "Recife, Graças"
+  },
+  "sobre": {
+    "titulo": "Sobre",
+    "texto": "Sou psicóloga formada pela Universidade Federal de Pernambuco, com formação em psicanálise e experiência em clínica com jovens e adultos. (Texto fictício do ensaio geral.)"
+  },
+  "faq": [],
+  "faqTitulo": "Perguntas frequentes",
+  "convite": {
+    "titulo": "Um convite à conversa",
+    "texto": "",
+    "botaoFinal": "Agendar uma primeira conversa"
+  },
+  "fotos": {
+    "hero": {
+      "src": "",
+      "foco": {
+        "x": 50,
+        "y": 20
+      },
+      "focoMobile": null,
+      "zoom": 1,
+      "pb": false
+    },
+    "sobre": {
+      "src": "",
+      "foco": {
+        "x": 50,
+        "y": 20
+      },
+      "focoMobile": null,
+      "zoom": 1,
+      "pb": false
+    },
+    "espaco1": {
+      "src": "",
+      "foco": {
+        "x": 50,
+        "y": 20
+      },
+      "focoMobile": null,
+      "zoom": 1,
+      "pb": false
+    },
+    "espaco2": {
+      "src": "",
+      "foco": {
+        "x": 50,
+        "y": 20
+      },
+      "focoMobile": null,
+      "zoom": 1,
+      "pb": false
+    },
+    "og": {
+      "src": "",
+      "foco": {
+        "x": 50,
+        "y": 20
+      },
+      "focoMobile": null,
+      "zoom": 1,
+      "pb": false
+    }
+  },
+  "design": {
+    "destaque": "#31456b",
+    "escalaFonte": 1,
+    "respiros": 1,
+    "clima": "equilibrado",
+    "ordem": [
+      "para-quem",
+      "citacao",
+      "como-funciona",
+      "espaco",
+      "sobre",
+      "faq"
+    ],
+    "animacao": true,
+    "duracaoAnimacao": null,
+    "alturaFoto": "padrao",
+    "citacaoTamanho": 1,
+    "precoDestaque": true,
+    "precoFator": 1,
+    "livre": {
+      "papel": "#fdf6ec",
+      "tinta": "",
+      "suave": "",
+      "linha": "",
+      "destaque": "",
+      "cartao": "",
+      "parTipografico": 3,
+      "cantos": "reto",
+      "formaFoto": "circular",
+      "botaoFator": null,
+      "alcance": "site"
+    }
+  },
+  "aparelho": {
+    "mobile": {
+      "escalaFonte": null,
+      "respiros": null,
+      "alturaFoto": null
+    }
+  },
+  "publicacao": {
+    "tituloAba": "",
+    "descricao": "",
+    "endereco": "",
+    "adsId": "",
+    "adsRotulo": "",
+    "credito": true,
+    "creditoTexto": "Site criado por Sites para Psicólogos",
+    "mensagemWhats": "Olá! Vim pelo seu site e gostaria de saber mais sobre a psicoterapia.",
+    "botaoFlutuante": "WhatsApp",
+    "linhaOnline": "On-line para todo o Brasil"
+  },
+  "documentos": {
+    "material-explicativo": {
+      "situacao": "para-enviar",
+      "enviadoEm": "",
+      "assinadoEm": "",
+      "arquivo": null
+    },
+    "contrato": {
+      "situacao": "para-enviar",
+      "enviadoEm": "",
+      "assinadoEm": "",
+      "arquivo": null
+    },
+    "roteiro-entrega": {
+      "situacao": "para-enviar",
+      "enviadoEm": "",
+      "assinadoEm": "",
+      "arquivo": null
+    },
+    "ficha-campanha": {
+      "situacao": "para-enviar",
+      "enviadoEm": "",
+      "assinadoEm": "",
+      "arquivo": null
+    }
+  },
+  "midiaBanco": [],
+  "aprovacao": {
+    "status": "aguardando",
+    "codigo": ""
+  },
+  "saude": {
+    "dominioConectado": false,
+    "https": false,
+    "ultimaPublicacao": null
+  },
+  "criadoEm": "2026-12-26T21:00:16.572Z",
+  "atualizadoEm": "2026-12-26T21:00:16.573Z",
+  "pedidoOrigem": {
+    "id": "ped-my4wjtpc-817704",
+    "recebidoEm": "2026-12-26T20:59:06.913Z"
+  }
+}
